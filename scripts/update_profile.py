@@ -5,6 +5,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
 
+import utils.transport
+import utils.session
 ROOT=Path(__file__).resolve().parents[1]
 ASSETS=ROOT/'assets'; DATA=ROOT/'data'
 USER=os.environ.get('GITHUB_USER','Ki-Will'); TOKEN=os.environ.get('GITHUB_TOKEN','')
