@@ -6,12 +6,12 @@
   "following": 13,
   "public_repos": 129,
   "stars": 20,
-  "contributions": 2905,
-  "active_days": 144,
-  "commit_contributions": 2096,
+  "contributions": 2904,
+  "active_days": 143,
+  "commit_contributions": 2095,
   "issue_contributions": 0,
   "pr_contributions": 74,
-  "generated_at": "2026-11-28T14:19:08.657612+00:00",
+  "generated_at": "2026-11-29T14:22:52.832996+00:00",
   "stack": [
     {
       "name": "TypeScript",
@@ -36,33 +36,23 @@
   ],
   "projects": [
     {
+      "name": "Ki-Will",
+      "description": "My profile",
+      "language": "Python",
+      "stars": 1,
+      "url": "https://github.com/Ki-Will/Ki-Will",
+      "pushed_at": "2026-11-28T14:19:10Z"
+    },
+    {
       "name": "tekana-project",
       "description": "This is a Repo for Tekana  backend a system designed to improve security thing work f",
       "language": "TypeScript",
       "stars": 1,
       "url": "https://github.com/Ki-Will/tekana-project",
       "pushed_at": "2026-11-28T09:40:37Z"
-    },
-    {
-      "name": "Social-media-app",
-      "description": "Simple social media app where you can send messages, post content and videos, create ",
-      "language": "TypeScript",
-      "stars": 1,
-      "url": "https://github.com/Ki-Will/Social-media-app",
-      "pushed_at": "2026-11-28T09:39:35Z"
     }
   ],
   "days": [
-    {
-      "date": "2025-11-28",
-      "contributionCount": 1,
-      "contributionLevel": "FIRST_QUARTILE"
-    },
-    {
-      "date": "2025-11-29",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
     {
       "date": "2025-11-30",
       "contributionCount": 0,
@@ -1880,6 +1870,11 @@
     },
     {
       "date": "2026-11-28",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
+    },
+    {
+      "date": "2026-11-29",
       "contributionCount": 0,
       "contributionLevel": "NONE"
     }
