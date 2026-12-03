@@ -6,12 +6,12 @@
   "following": 13,
   "public_repos": 129,
   "stars": 20,
-  "contributions": 2912,
+  "contributions": 2935,
   "active_days": 144,
-  "commit_contributions": 2095,
+  "commit_contributions": 2108,
   "issue_contributions": 0,
   "pr_contributions": 74,
-  "generated_at": "2026-12-01T23:58:56.987496+00:00",
+  "generated_at": "2026-12-03T05:14:17.278512+00:00",
   "stack": [
     {
       "name": "TypeScript",
@@ -36,33 +36,23 @@
   ],
   "projects": [
     {
-      "name": "mobile-modal",
-      "description": "usage of modal ",
-      "language": "TypeScript",
+      "name": "whole-body-tracking",
+      "description": "simple whole body tracking that allows trackng the whole body even if the face is hid",
+      "language": "Python",
       "stars": 0,
-      "url": "https://github.com/Ki-Will/mobile-modal",
-      "pushed_at": "2026-12-01T16:36:25Z"
+      "url": "https://github.com/Ki-Will/whole-body-tracking",
+      "pushed_at": "2026-12-03T05:13:34Z"
     },
     {
-      "name": "Ki-Will",
-      "description": "My profile",
+      "name": "vehicle_ml_dashboard",
+      "description": "this is a simple dashboard shocasing use of pandas and django",
       "language": "Python",
-      "stars": 1,
-      "url": "https://github.com/Ki-Will/Ki-Will",
-      "pushed_at": "2026-11-30T17:05:41Z"
+      "stars": 0,
+      "url": "https://github.com/Ki-Will/vehicle_ml_dashboard",
+      "pushed_at": "2026-12-03T05:12:40Z"
     }
   ],
   "days": [
-    {
-      "date": "2025-12-01",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
-    {
-      "date": "2025-12-02",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
     {
       "date": "2025-12-03",
       "contributionCount": 2,
@@ -1230,7 +1220,7 @@
     },
     {
       "date": "2026-07-24",
-      "contributionCount": 18,
+      "contributionCount": 19,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1460,7 +1450,7 @@
     },
     {
       "date": "2026-09-08",
-      "contributionCount": 27,
+      "contributionCount": 28,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1535,7 +1525,7 @@
     },
     {
       "date": "2026-09-23",
-      "contributionCount": 10,
+      "contributionCount": 11,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1565,7 +1555,7 @@
     },
     {
       "date": "2026-09-29",
-      "contributionCount": 21,
+      "contributionCount": 24,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1575,7 +1565,7 @@
     },
     {
       "date": "2026-10-01",
-      "contributionCount": 13,
+      "contributionCount": 15,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1610,7 +1600,7 @@
     },
     {
       "date": "2026-10-08",
-      "contributionCount": 6,
+      "contributionCount": 7,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1630,7 +1620,7 @@
     },
     {
       "date": "2026-10-12",
-      "contributionCount": 10,
+      "contributionCount": 11,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1640,7 +1630,7 @@
     },
     {
       "date": "2026-10-14",
-      "contributionCount": 17,
+      "contributionCount": 18,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1655,7 +1645,7 @@
     },
     {
       "date": "2026-10-17",
-      "contributionCount": 19,
+      "contributionCount": 21,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1670,7 +1660,7 @@
     },
     {
       "date": "2026-10-20",
-      "contributionCount": 26,
+      "contributionCount": 29,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1680,7 +1670,7 @@
     },
     {
       "date": "2026-10-22",
-      "contributionCount": 41,
+      "contributionCount": 42,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1695,7 +1685,7 @@
     },
     {
       "date": "2026-10-25",
-      "contributionCount": 23,
+      "contributionCount": 24,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1705,7 +1695,7 @@
     },
     {
       "date": "2026-10-27",
-      "contributionCount": 14,
+      "contributionCount": 15,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1775,7 +1765,7 @@
     },
     {
       "date": "2026-11-10",
-      "contributionCount": 6,
+      "contributionCount": 7,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1785,7 +1775,7 @@
     },
     {
       "date": "2026-11-12",
-      "contributionCount": 39,
+      "contributionCount": 40,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1805,7 +1795,7 @@
     },
     {
       "date": "2026-11-16",
-      "contributionCount": 12,
+      "contributionCount": 13,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1880,8 +1870,18 @@
     },
     {
       "date": "2026-12-01",
-      "contributionCount": 9,
+      "contributionCount": 10,
       "contributionLevel": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-02",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
+    },
+    {
+      "date": "2026-12-03",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
     }
   ]
 }
