@@ -3,15 +3,15 @@
   "name": "Prince Bonheur",
   "bio": "Software Eng. , @Blinktechnologies-company ",
   "followers": 7,
-  "following": 13,
-  "public_repos": 129,
+  "following": 10,
+  "public_repos": 130,
   "stars": 20,
-  "contributions": 2935,
+  "contributions": 2934,
   "active_days": 144,
-  "commit_contributions": 2108,
+  "commit_contributions": 2107,
   "issue_contributions": 0,
   "pr_contributions": 74,
-  "generated_at": "2026-12-03T05:14:17.278512+00:00",
+  "generated_at": "2026-12-04T06:03:55.740554+00:00",
   "stack": [
     {
       "name": "TypeScript",
@@ -36,28 +36,23 @@
   ],
   "projects": [
     {
-      "name": "whole-body-tracking",
-      "description": "simple whole body tracking that allows trackng the whole body even if the face is hid",
-      "language": "Python",
-      "stars": 0,
-      "url": "https://github.com/Ki-Will/whole-body-tracking",
-      "pushed_at": "2026-12-03T05:13:34Z"
+      "name": "Social-media-app",
+      "description": "Simple social media app where you can send messages, post content and videos, create ",
+      "language": "TypeScript",
+      "stars": 1,
+      "url": "https://github.com/Ki-Will/Social-media-app",
+      "pushed_at": "2026-12-04T03:43:27Z"
     },
     {
-      "name": "vehicle_ml_dashboard",
-      "description": "this is a simple dashboard shocasing use of pandas and django",
-      "language": "Python",
+      "name": "ScoreXam",
+      "description": "ScoreXam application",
+      "language": "code",
       "stars": 0,
-      "url": "https://github.com/Ki-Will/vehicle_ml_dashboard",
-      "pushed_at": "2026-12-03T05:12:40Z"
+      "url": "https://github.com/Ki-Will/ScoreXam",
+      "pushed_at": "2026-12-03T07:39:28Z"
     }
   ],
   "days": [
-    {
-      "date": "2025-12-03",
-      "contributionCount": 2,
-      "contributionLevel": "FIRST_QUARTILE"
-    },
     {
       "date": "2025-12-04",
       "contributionCount": 4,
@@ -905,7 +900,7 @@
     },
     {
       "date": "2026-05-22",
-      "contributionCount": 2,
+      "contributionCount": 1,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1880,6 +1875,11 @@
     },
     {
       "date": "2026-12-03",
+      "contributionCount": 2,
+      "contributionLevel": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-04",
       "contributionCount": 0,
       "contributionLevel": "NONE"
     }
