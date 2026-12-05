@@ -6,12 +6,12 @@
   "following": 10,
   "public_repos": 130,
   "stars": 20,
-  "contributions": 2934,
-  "active_days": 144,
-  "commit_contributions": 2107,
+  "contributions": 2930,
+  "active_days": 143,
+  "commit_contributions": 2103,
   "issue_contributions": 0,
   "pr_contributions": 74,
-  "generated_at": "2026-12-04T06:03:55.740554+00:00",
+  "generated_at": "2026-12-05T14:29:47.364063+00:00",
   "stack": [
     {
       "name": "TypeScript",
@@ -36,28 +36,23 @@
   ],
   "projects": [
     {
+      "name": "Ki-Will",
+      "description": "My profile",
+      "language": "Python",
+      "stars": 1,
+      "url": "https://github.com/Ki-Will/Ki-Will",
+      "pushed_at": "2026-12-04T06:03:57Z"
+    },
+    {
       "name": "Social-media-app",
       "description": "Simple social media app where you can send messages, post content and videos, create ",
       "language": "TypeScript",
       "stars": 1,
       "url": "https://github.com/Ki-Will/Social-media-app",
       "pushed_at": "2026-12-04T03:43:27Z"
-    },
-    {
-      "name": "ScoreXam",
-      "description": "ScoreXam application",
-      "language": "code",
-      "stars": 0,
-      "url": "https://github.com/Ki-Will/ScoreXam",
-      "pushed_at": "2026-12-03T07:39:28Z"
     }
   ],
   "days": [
-    {
-      "date": "2025-12-04",
-      "contributionCount": 4,
-      "contributionLevel": "FIRST_QUARTILE"
-    },
     {
       "date": "2025-12-05",
       "contributionCount": 0,
@@ -1880,6 +1875,11 @@
     },
     {
       "date": "2026-12-04",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
+    },
+    {
+      "date": "2026-12-05",
       "contributionCount": 0,
       "contributionLevel": "NONE"
     }
