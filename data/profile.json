@@ -6,58 +6,53 @@
   "following": 10,
   "public_repos": 130,
   "stars": 20,
-  "contributions": 2931,
+  "contributions": 2948,
   "active_days": 143,
-  "commit_contributions": 2104,
+  "commit_contributions": 2113,
   "issue_contributions": 0,
   "pr_contributions": 74,
-  "generated_at": "2026-12-07T17:13:23.318518+00:00",
+  "generated_at": "2026-12-08T16:52:35.411834+00:00",
   "stack": [
     {
       "name": "TypeScript",
-      "percent": 55
+      "percent": 52
     },
     {
       "name": "Python",
-      "percent": 28
+      "percent": 27
     },
     {
       "name": "Swift",
       "percent": 9
     },
     {
-      "name": "Clojure",
-      "percent": 4
+      "name": "Jupyter Notebook",
+      "percent": 8
     },
     {
-      "name": "Rust",
-      "percent": 3
+      "name": "Clojure",
+      "percent": 4
     }
   ],
   "projects": [
     {
-      "name": "Ki-Will",
-      "description": "My profile",
-      "language": "Python",
-      "stars": 1,
-      "url": "https://github.com/Ki-Will/Ki-Will",
-      "pushed_at": "2026-12-06T14:30:32Z"
+      "name": "Web3-1",
+      "description": "later ",
+      "language": "JavaScript",
+      "stars": 0,
+      "url": "https://github.com/Ki-Will/Web3-1",
+      "pushed_at": "2026-12-08T06:14:44Z"
     },
     {
-      "name": "Social-media-app",
-      "description": "Simple social media app where you can send messages, post content and videos, create ",
-      "language": "TypeScript",
+      "name": "Vortex",
+      "description": "An interactive car game built with Python and Joystick Arduino to make it interactive",
+      "language": "Python",
       "stars": 1,
-      "url": "https://github.com/Ki-Will/Social-media-app",
-      "pushed_at": "2026-12-04T03:43:27Z"
+      "url": "https://github.com/Ki-Will/Vortex",
+      "pushed_at": "2026-12-08T06:14:03Z"
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
     {
       "date": "2025-12-08",
       "contributionCount": 0,
@@ -80,7 +75,7 @@
     },
     {
       "date": "2025-12-12",
-      "contributionCount": 1,
+      "contributionCount": 2,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -170,7 +165,7 @@
     },
     {
       "date": "2025-12-30",
-      "contributionCount": 7,
+      "contributionCount": 8,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -230,7 +225,7 @@
     },
     {
       "date": "2026-01-11",
-      "contributionCount": 4,
+      "contributionCount": 5,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -290,7 +285,7 @@
     },
     {
       "date": "2026-01-23",
-      "contributionCount": 6,
+      "contributionCount": 8,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -350,7 +345,7 @@
     },
     {
       "date": "2026-02-04",
-      "contributionCount": 1,
+      "contributionCount": 2,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -390,12 +385,12 @@
     },
     {
       "date": "2026-02-12",
-      "contributionCount": 3,
+      "contributionCount": 4,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
       "date": "2026-02-13",
-      "contributionCount": 85,
+      "contributionCount": 86,
       "contributionLevel": "SECOND_QUARTILE"
     },
     {
@@ -415,7 +410,7 @@
     },
     {
       "date": "2026-02-17",
-      "contributionCount": 4,
+      "contributionCount": 5,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -970,7 +965,7 @@
     },
     {
       "date": "2026-06-08",
-      "contributionCount": 19,
+      "contributionCount": 20,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -990,7 +985,7 @@
     },
     {
       "date": "2026-06-12",
-      "contributionCount": 21,
+      "contributionCount": 22,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1010,7 +1005,7 @@
     },
     {
       "date": "2026-06-16",
-      "contributionCount": 28,
+      "contributionCount": 29,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1020,7 +1015,7 @@
     },
     {
       "date": "2026-06-18",
-      "contributionCount": 6,
+      "contributionCount": 7,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1640,7 +1635,7 @@
     },
     {
       "date": "2026-10-20",
-      "contributionCount": 29,
+      "contributionCount": 30,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1755,7 +1750,7 @@
     },
     {
       "date": "2026-11-12",
-      "contributionCount": 40,
+      "contributionCount": 41,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1775,7 +1770,7 @@
     },
     {
       "date": "2026-11-16",
-      "contributionCount": 13,
+      "contributionCount": 14,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1850,7 +1845,7 @@
     },
     {
       "date": "2026-12-01",
-      "contributionCount": 10,
+      "contributionCount": 11,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1880,6 +1875,11 @@
     },
     {
       "date": "2026-12-07",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
+    },
+    {
+      "date": "2026-12-08",
       "contributionCount": 0,
       "contributionLevel": "NONE"
     }
