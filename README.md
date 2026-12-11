@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="./assets/hero.svg?v=78" alt="Prince Bonheur GitHub profile" width="860">
+<img src="./assets/hero.svg?v=79" alt="Prince Bonheur GitHub profile" width="860">
 
-<img src="./assets/system-scan.svg?v=78" alt="Live GitHub profile system scan" width="1180">
+<img src="./assets/system-scan.svg?v=79" alt="Live GitHub profile system scan" width="1180">
 
-<img src="./assets/projects.svg?v=78" alt="Live projects" width="860">
+<img src="./assets/projects.svg?v=79" alt="Live projects" width="860">
 
-<img src="./assets/stack.svg?v=78" alt="Live language stack" width="860">
+<img src="./assets/stack.svg?v=79" alt="Live language stack" width="860">
 
-<img src="./assets/heatmap.svg?v=78" alt="Live contribution activity" width="860">
+<img src="./assets/heatmap.svg?v=79" alt="Live contribution activity" width="860">
 
 </div>
