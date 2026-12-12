@@ -6,12 +6,12 @@
   "following": 10,
   "public_repos": 130,
   "stars": 21,
-  "contributions": 2948,
+  "contributions": 2962,
   "active_days": 143,
-  "commit_contributions": 2113,
+  "commit_contributions": 2123,
   "issue_contributions": 0,
   "pr_contributions": 74,
-  "generated_at": "2026-12-11T22:06:20.215370+00:00",
+  "generated_at": "2026-12-12T20:52:31.645127+00:00",
   "stack": [
     {
       "name": "TypeScript",
@@ -36,28 +36,23 @@
   ],
   "projects": [
     {
-      "name": "tekana-project",
-      "description": "This is a Repo for Tekana  backend a system designed to improve security thing work f",
-      "language": "TypeScript",
-      "stars": 1,
-      "url": "https://github.com/Ki-Will/tekana-project",
-      "pushed_at": "2026-12-11T10:36:51Z"
+      "name": "whole-body-tracking",
+      "description": "simple whole body tracking that allows trackng the whole body even if the face is hid",
+      "language": "Python",
+      "stars": 0,
+      "url": "https://github.com/Ki-Will/whole-body-tracking",
+      "pushed_at": "2026-12-12T02:04:19Z"
     },
     {
-      "name": "Ki-Will",
-      "description": "My profile",
+      "name": "vehicle_ml_dashboard",
+      "description": "this is a simple dashboard shocasing use of pandas and django",
       "language": "Python",
-      "stars": 1,
-      "url": "https://github.com/Ki-Will/Ki-Will",
-      "pushed_at": "2026-12-10T20:59:35Z"
+      "stars": 0,
+      "url": "https://github.com/Ki-Will/vehicle_ml_dashboard",
+      "pushed_at": "2026-12-12T02:03:44Z"
     }
   ],
   "days": [
-    {
-      "date": "2025-12-11",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
     {
       "date": "2025-12-12",
       "contributionCount": 2,
@@ -1525,7 +1520,7 @@
     },
     {
       "date": "2026-10-01",
-      "contributionCount": 15,
+      "contributionCount": 16,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1580,7 +1575,7 @@
     },
     {
       "date": "2026-10-12",
-      "contributionCount": 11,
+      "contributionCount": 12,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1590,7 +1585,7 @@
     },
     {
       "date": "2026-10-14",
-      "contributionCount": 18,
+      "contributionCount": 19,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1605,7 +1600,7 @@
     },
     {
       "date": "2026-10-17",
-      "contributionCount": 21,
+      "contributionCount": 23,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1620,7 +1615,7 @@
     },
     {
       "date": "2026-10-20",
-      "contributionCount": 30,
+      "contributionCount": 33,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1630,7 +1625,7 @@
     },
     {
       "date": "2026-10-22",
-      "contributionCount": 42,
+      "contributionCount": 43,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1645,7 +1640,7 @@
     },
     {
       "date": "2026-10-25",
-      "contributionCount": 24,
+      "contributionCount": 25,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1655,7 +1650,7 @@
     },
     {
       "date": "2026-10-27",
-      "contributionCount": 15,
+      "contributionCount": 16,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1725,7 +1720,7 @@
     },
     {
       "date": "2026-11-10",
-      "contributionCount": 7,
+      "contributionCount": 8,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1735,7 +1730,7 @@
     },
     {
       "date": "2026-11-12",
-      "contributionCount": 41,
+      "contributionCount": 42,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1830,7 +1825,7 @@
     },
     {
       "date": "2026-12-01",
-      "contributionCount": 11,
+      "contributionCount": 12,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1880,6 +1875,11 @@
     },
     {
       "date": "2026-12-11",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
+    },
+    {
+      "date": "2026-12-12",
       "contributionCount": 0,
       "contributionLevel": "NONE"
     }
