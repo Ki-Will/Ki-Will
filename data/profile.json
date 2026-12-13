@@ -3,15 +3,15 @@
   "name": "Prince Bonheur",
   "bio": "Software Eng. , @Blinktechnologies-company ",
   "followers": 7,
-  "following": 10,
+  "following": 9,
   "public_repos": 130,
-  "stars": 21,
-  "contributions": 2962,
-  "active_days": 143,
-  "commit_contributions": 2123,
+  "stars": 20,
+  "contributions": 2960,
+  "active_days": 142,
+  "commit_contributions": 2121,
   "issue_contributions": 0,
   "pr_contributions": 74,
-  "generated_at": "2026-12-12T20:52:31.645127+00:00",
+  "generated_at": "2026-12-13T20:02:17.979838+00:00",
   "stack": [
     {
       "name": "TypeScript",
@@ -36,33 +36,23 @@
   ],
   "projects": [
     {
+      "name": "Ki-Will",
+      "description": "My profile",
+      "language": "Python",
+      "stars": 1,
+      "url": "https://github.com/Ki-Will/Ki-Will",
+      "pushed_at": "2026-12-12T20:52:33Z"
+    },
+    {
       "name": "whole-body-tracking",
       "description": "simple whole body tracking that allows trackng the whole body even if the face is hid",
       "language": "Python",
       "stars": 0,
       "url": "https://github.com/Ki-Will/whole-body-tracking",
       "pushed_at": "2026-12-12T02:04:19Z"
-    },
-    {
-      "name": "vehicle_ml_dashboard",
-      "description": "this is a simple dashboard shocasing use of pandas and django",
-      "language": "Python",
-      "stars": 0,
-      "url": "https://github.com/Ki-Will/vehicle_ml_dashboard",
-      "pushed_at": "2026-12-12T02:03:44Z"
     }
   ],
   "days": [
-    {
-      "date": "2025-12-12",
-      "contributionCount": 2,
-      "contributionLevel": "FIRST_QUARTILE"
-    },
-    {
-      "date": "2025-12-13",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
     {
       "date": "2025-12-14",
       "contributionCount": 0,
@@ -1880,6 +1870,11 @@
     },
     {
       "date": "2026-12-12",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
+    },
+    {
+      "date": "2026-12-13",
       "contributionCount": 0,
       "contributionLevel": "NONE"
     }
