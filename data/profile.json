@@ -4,14 +4,14 @@
   "bio": "Software Eng. , @Blinktechnologies-company ",
   "followers": 7,
   "following": 9,
-  "public_repos": 130,
+  "public_repos": 131,
   "stars": 19,
-  "contributions": 2960,
-  "active_days": 142,
-  "commit_contributions": 2121,
+  "contributions": 2973,
+  "active_days": 141,
+  "commit_contributions": 2128,
   "issue_contributions": 0,
   "pr_contributions": 74,
-  "generated_at": "2026-12-14T22:54:39.452971+00:00",
+  "generated_at": "2026-12-16T01:21:06.695320+00:00",
   "stack": [
     {
       "name": "TypeScript",
@@ -36,33 +36,23 @@
   ],
   "projects": [
     {
-      "name": "Ki-Will",
-      "description": "My profile",
-      "language": "Python",
-      "stars": 1,
-      "url": "https://github.com/Ki-Will/Ki-Will",
-      "pushed_at": "2026-12-13T20:02:19Z"
-    },
-    {
       "name": "whole-body-tracking",
       "description": "simple whole body tracking that allows trackng the whole body even if the face is hid",
       "language": "Python",
       "stars": 0,
       "url": "https://github.com/Ki-Will/whole-body-tracking",
-      "pushed_at": "2026-12-12T02:04:19Z"
+      "pushed_at": "2026-12-15T19:09:07Z"
+    },
+    {
+      "name": "vehicle_ml_dashboard",
+      "description": "this is a simple dashboard shocasing use of pandas and django",
+      "language": "Python",
+      "stars": 0,
+      "url": "https://github.com/Ki-Will/vehicle_ml_dashboard",
+      "pushed_at": "2026-12-15T19:08:31Z"
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
-    {
-      "date": "2025-12-15",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
     {
       "date": "2025-12-16",
       "contributionCount": 0,
@@ -850,13 +840,13 @@
     },
     {
       "date": "2026-05-22",
-      "contributionCount": 1,
-      "contributionLevel": "FIRST_QUARTILE"
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
     },
     {
       "date": "2026-05-23",
-      "contributionCount": 1,
-      "contributionLevel": "FIRST_QUARTILE"
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
     },
     {
       "date": "2026-05-24",
@@ -1510,7 +1500,7 @@
     },
     {
       "date": "2026-10-01",
-      "contributionCount": 16,
+      "contributionCount": 18,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1545,7 +1535,7 @@
     },
     {
       "date": "2026-10-08",
-      "contributionCount": 7,
+      "contributionCount": 8,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1565,7 +1555,7 @@
     },
     {
       "date": "2026-10-12",
-      "contributionCount": 12,
+      "contributionCount": 13,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1590,7 +1580,7 @@
     },
     {
       "date": "2026-10-17",
-      "contributionCount": 23,
+      "contributionCount": 24,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1605,7 +1595,7 @@
     },
     {
       "date": "2026-10-20",
-      "contributionCount": 33,
+      "contributionCount": 34,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1630,7 +1620,7 @@
     },
     {
       "date": "2026-10-25",
-      "contributionCount": 25,
+      "contributionCount": 26,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1640,7 +1630,7 @@
     },
     {
       "date": "2026-10-27",
-      "contributionCount": 16,
+      "contributionCount": 17,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1710,7 +1700,7 @@
     },
     {
       "date": "2026-11-10",
-      "contributionCount": 8,
+      "contributionCount": 9,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1740,7 +1730,7 @@
     },
     {
       "date": "2026-11-16",
-      "contributionCount": 14,
+      "contributionCount": 15,
       "contributionLevel": "FIRST_QUARTILE"
     },
     {
@@ -1880,6 +1870,16 @@
     },
     {
       "date": "2026-12-14",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
+    },
+    {
+      "date": "2026-12-15",
+      "contributionCount": 5,
+      "contributionLevel": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-16",
       "contributionCount": 0,
       "contributionLevel": "NONE"
     }
