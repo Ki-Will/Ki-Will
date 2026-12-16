@@ -11,7 +11,7 @@
   "commit_contributions": 2128,
   "issue_contributions": 0,
   "pr_contributions": 74,
-  "generated_at": "2026-12-16T01:21:06.695320+00:00",
+  "generated_at": "2026-12-16T16:05:51.162659+00:00",
   "stack": [
     {
       "name": "TypeScript",
@@ -36,20 +36,20 @@
   ],
   "projects": [
     {
+      "name": "Ki-Will",
+      "description": "My profile",
+      "language": "Python",
+      "stars": 1,
+      "url": "https://github.com/Ki-Will/Ki-Will",
+      "pushed_at": "2026-12-16T01:21:08Z"
+    },
+    {
       "name": "whole-body-tracking",
       "description": "simple whole body tracking that allows trackng the whole body even if the face is hid",
       "language": "Python",
       "stars": 0,
       "url": "https://github.com/Ki-Will/whole-body-tracking",
       "pushed_at": "2026-12-15T19:09:07Z"
-    },
-    {
-      "name": "vehicle_ml_dashboard",
-      "description": "this is a simple dashboard shocasing use of pandas and django",
-      "language": "Python",
-      "stars": 0,
-      "url": "https://github.com/Ki-Will/vehicle_ml_dashboard",
-      "pushed_at": "2026-12-15T19:08:31Z"
     }
   ],
   "days": [
