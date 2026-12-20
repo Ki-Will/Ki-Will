@@ -112,7 +112,7 @@
     <text x="18" y="58" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="700" fill="#22c55e">Ki-Will<tspan fill="#00ff00"> _<animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></tspan></text>
     <text x="18" y="79" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#4ade80">My profile</text>
     
-    <text x="18" y="150" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#4ade80"><tspan fill="#4b8cd2">&#9733;</tspan> 1<tspan fill="#4ade80" fill-opacity="0.7" dx="12">updated 2026-12-18</tspan></text>
+    <text x="18" y="150" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#4ade80"><tspan fill="#4b8cd2">&#9733;</tspan> 1<tspan fill="#4ade80" fill-opacity="0.7" dx="12">updated 2026-12-19</tspan></text>
     
     </g>
   </a>
